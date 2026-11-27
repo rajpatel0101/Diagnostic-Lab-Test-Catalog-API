@@ -1,0 +1,10 @@
+.git
+.github
+.terraform
+*.tfstate
+__pycache__
+*.pyc
+.pytest_cache
+generated
+evidence
+logs

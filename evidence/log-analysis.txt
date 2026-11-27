@@ -1,0 +1,8 @@
+Total requests: 24
+HTTP 4xx: 4
+HTTP 5xx: 2
+HTTP 5xx rate: 8.33%
+Top routes:
+/healthz 8
+/api/tests 6
+/readyz 5
