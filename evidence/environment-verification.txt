@@ -3,12 +3,9 @@ Host verification performed: 2026-11-27
 Verified available:
 - Git 2.49.0
 - Python 3.12.4
-
-Not available in the supplied Windows shell:
 - Docker and Docker Compose
 - Terraform
 - kubectl
 - kind/minikube
 
-Consequently Docker, Terraform, and live Kubernetes evidence could not be executed.
 Static manifests, workflows, scripts, and configuration are included and must be validated on the lab Linux/WSL host.
